@@ -54,7 +54,7 @@ I'm a CS undergrad at VIT Chennai who cares more about shipping working AI syste
 
 | Project | Description | Stack | Status |
 |---|---|---|:---:|
-| **[SentinelX](https://github.com/ishani2025/sentinelx)** | AI Security Operations Center — a supervisor agent orchestrates specialized sub-agents to triage, investigate, and contain live intrusions in real time. Built the **agentic layer in React**: the Knowledge, Policy & Risk nodes powering the investigation graph 👥 *team project* | React, Agentic AI, Multi-Agent Systems, MITRE ATT&CK | ✅ |
+| **[SoCx](https://github.com/ishani2025/sentinelx)** | AI Security Operations Center — a supervisor agent orchestrates specialized sub-agents to triage, investigate, and contain live intrusions in real time. Built the **agentic layer in React**: the Knowledge, Policy & Risk nodes powering the investigation graph 👥 *team project* | React, Agentic AI, Multi-Agent Systems, MITRE ATT&CK | ✅ |
 | **[LogSentinel](https://github.com/ishani2025/LogSentinel)** | Dual-agent RAG pipeline for debugging Java/Python logs, with FAISS vector search for sub-second retrieval and a custom eval harness for prompt reliability | FastAPI, FAISS, Ollama (Mistral), Streamlit | ✅ |
 | **[AuditOS](https://github.com/ishani2025/AuditOS)** | Mobile forensic verification system for EPR credits — pHash duplicate detection, real-world camera + liveness checks, immutable audit logs 🥈 *2nd place, CodeChef VITC Internal Quest* | Kotlin, Android Studio, Flask, SQLite, OpenCV | ✅ |
 | **AcuteAssist** | Clinical decision-support assistant — pipeline to cut context noise, outputs validated against safe JSON schemas, roadmap includes ABHA/UHID integration | Android Studio, Python, Ollama | 🚧 |
