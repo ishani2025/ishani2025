@@ -68,38 +68,22 @@ expedition_status: In progress
 
 ## 🌊 DEPTH MAP
 
-<div align="center">
+> Descending through the layers of computing.
 
-*An ongoing journey down the computing stack.*
-
-</div>
-
-```mermaid
-flowchart TD
-    A["☀ SURFACE · 0 m<br/>Application Development<br/>Android · React · APIs"]
-    B["▽ SHALLOW WATER · 50 m<br/>Machine Learning<br/>CNNs · Computer Vision"]
-    C["▽ BELOW THE SURFACE · 150 m<br/>AI Systems<br/>RAG · Agents · Local LLMs"]
-    D["▽ THE UNDERCURRENT · 300 m<br/>Embedded Intelligence<br/>ESP32 · Firmware · Edge ML"]
-    E["▽ DEEP WATER · 500 m<br/>Computer Architecture<br/>Digital Logic · Verilog · RISC-V"]
-    F["? UNCHARTED DEPTHS<br/>AI Compilers · Accelerators<br/>Semiconductor Design"]
-
-    A --> B --> C --> D --> E
-    E -.-> F
-
-    style A fill:#164D46,stroke:#86EAC5,color:#E2FFF4
-    style B fill:#103F3E,stroke:#65E6BC,color:#E2FFF4
-    style C fill:#0B3538,stroke:#46C7AC,color:#E2FFF4
-    style D fill:#082B30,stroke:#32B69E,color:#E2FFF4
-    style E fill:#061E26,stroke:#E4BA68,color:#FFE5A3,stroke-width:3px
-    style F fill:#030F17,stroke:#588A8C,color:#A2BEBB,stroke-dasharray:5 5
-```
+| Depth | Zone | Discovery | Status |
+|:---:|:---|:---|:---:|
+| ☀️ 0 m | **Surface** | Android · React · Backend APIs | 🟢 |
+| 🐟 50 m | **Shallows** | Machine Learning · Computer Vision | 🟢 |
+| 🐠 150 m | **Midwater** | RAG · Multi-Agent AI · Local LLMs | 🟢 |
+| 🐊 300 m | **Undercurrent** | ESP32 · Embedded ML · Firmware | 🟢 |
+| 🦈 500 m | **Deep Water** | RISC-V · Verilog · Digital Logic | 🟡 |
+| 🦑 ??? m | **The Abyss** | AI Compilers · Semiconductor Design | ⚪ |
 
 <div align="center">
 
-🟢 Explored &nbsp;&nbsp; 🟡 Currently investigating &nbsp;&nbsp; ⚪ Future expeditions
+<sub>🟢 Explored　 🟡 Currently investigating　 ⚪ Uncharted waters</sub>
 
 </div>
-
 <br/>
 
 ---
